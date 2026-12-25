@@ -32,6 +32,10 @@ The system consists of three parts working together for ultra-low latency:
 >
 > The overlay uses the Wayland Layer Shell protocol, making it natively compatible with modern Wayland compositors like KDE Plasma, Sway, and Hyprland.
 
+> **Looking for Windows?**
+>
+> A native Windows 10/11 (`x64` & `ARM64`) port with a Win32 layered overlay, WinRT sensor support, and Android companion pairing is maintained at **[Satya-Siba-Nayak/Mewtion-win](https://github.com/Satya-Siba-Nayak/Mewtion-win)** ([Releases](https://github.com/Satya-Siba-Nayak/Mewtion-win/releases)). Website: **[mewtion.aayuxh.dev](https://mewtion.aayuxh.dev/)**.
+
 ## Installation & Quick Start
 
 You can either install pre-built binaries (recommended, no Rust/Cargo required) or compile from source.
@@ -133,7 +137,7 @@ Key goals include:
 - [x] **Sensor Fusion:** Combine accelerometer and gyroscope data for more accurate motion detection and smoother movement.
 - [ ] **BLE Support:** Implement Bluetooth Low Energy as an alternative to the USB connection.
 - [ ] **iOS Support:** Create an iOS companion app to broadcast sensor data. *(Note: I do not own a Mac to develop the iOS companion app. If you are an iOS developer, contributions using* *`CoreMotion`* *and* *`NWConnection`* *are highly welcome! You can reference the* [***Mewtion-Android***](https://github.com/aayuxh-vim/Mewtion-Android) *repository for the expected stream format).*
-- [ ] **Windows Support:** Port the window management logic to the Windows API.
+- [x] **Windows Support:** Native Windows 10/11 (`x64` & `ARM64`) port built with Win32 layered windows and WinRT sensors at **[Satya-Siba-Nayak/Mewtion-win](https://github.com/Satya-Siba-Nayak/Mewtion-win)**.
 - [ ] **SteamOS In-Game Overlay Support:** Add support for displaying Mewtion's motion cues over games running on SteamOS, with compatibility for gamescope, fullscreen, and borderless modes while maintaining click-through behavior and minimal performance overhead.
 
 ## Troubleshooting
